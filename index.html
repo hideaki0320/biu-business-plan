@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>株式会社BIU 結婚相談所連盟加盟店拡大戦略</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif; }
+        .chart-container { height: 400px; margin: 20px 0; }
+        .section-break { border-bottom: 2px solid #e2e8f0; margin: 40px 0; padding-bottom: 20px; }
+         {
+            .page-break { page-break-before: auto; }
+            body { font-size: 12px; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-blue-900 to-blue-700 text-white p-8">
+        <div class="max-w-6xl mx-auto">
+            <h1 class="text-4xl font-bold mb-4">株式会社BIU 結婚相談所連盟</h1>
+            <h2 class="text-2xl mb-2">加盟店拡大戦略計画書</h2>
+            <p class="text-lg opacity-90">50年の信頼と実績を基盤とした持続的成長戦略</p>
+            <div class="mt-6 flex items-center justify-between">
+                <div class="flex items-center">
+                    <i class="fas fa-calendar-alt mr-2"></i>
+                    <span>2025年1月</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-building mr-2"></i>
+                    <span>株式会社BIU（日本ブライダル連盟）</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto bg-white p-8 shadow-lg">
+        
+        <!-- エグゼクティブサマリー -->
+        <section class="mb-12">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-star text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">エグゼクティブサマリー</h2>
+            </div>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-6">
+                <p class="text-lg leading-relaxed mb-4">
+                    株式会社BIUは1972年創業の業界最古の結婚相談所連盟として、現在約1,610店の加盟店を有しています。
+                    変化する婚活市場において、当社の持つ「50年の信頼性」「低価格での開業機会」「純粋加盟店モデル」という
+                    独自の強みを活かし、3年間で240店の新規加盟店獲得を目指します。
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-green-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-target text-green-600 text-3xl mb-3"></i>
+                    <h3 class="text-xl font-bold mb-2">成長目標</h3>
+                    <p class="text-gray-700">3年間で<span class="font-bold text-green-600">15%成長</span></p>
+                    <p class="text-sm text-gray-600">1,610店 → 1,850店</p>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-yen-sign text-blue-600 text-3xl mb-3"></i>
+                    <h3 class="text-xl font-bold mb-2">投資計画</h3>
+                    <p class="text-gray-700">総額<span class="font-bold text-blue-600">3,500万円</span></p>
+                    <p class="text-sm text-gray-600">効率的なリソース配分</p>
+                </div>
+                <div class="bg-purple-50 p-6 rounded-lg text-center">
+                    <i class="fas fa-chart-line text-purple-600 text-3xl mb-3"></i>
+                    <h3 class="text-xl font-bold mb-2">投資回収</h3>
+                    <p class="text-gray-700">約<span class="font-bold text-purple-600">7ヶ月</span>で回収</p>
+                    <p class="text-sm text-gray-600">持続可能な成長モデル</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 市場環境分析 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-chart-bar text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">市場環境分析</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-700">市場の現状</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-circle text-red-500 text-xs mt-2 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">婚姻件数減少:</span>
+                                <span class="text-gray-600">499,999組（2024年、2年連続50万組割れ）</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-circle text-red-500 text-xs mt-2 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">出生数減少:</span>
+                                <span class="text-gray-600">720,988人（2024年、過去最少）</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-circle text-green-500 text-xs mt-2 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">若年層利用増加:</span>
+                                <span class="text-gray-600">20代の結婚相談所利用が2019年比2.5倍</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-circle text-green-500 text-xs mt-2 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">中高年需要拡大:</span>
+                                <span class="text-gray-600">50代以上の利用が約2倍増加</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-gray-700">市場規模</h3>
+                    <div class="bg-gray-50 p-4 rounded-lg">
+                        <div class="mb-4">
+                            <span class="text-2xl font-bold text-blue-600">500-600億円</span>
+                            <span class="text-gray-600 block">年間市場規模</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="text-2xl font-bold text-green-600">3,700-3,900社</span>
+                            <span class="text-gray-600 block">事業者数（約7割が個人経営）</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-bold text-purple-600">約60万人</span>
+                            <span class="text-gray-600 block">総会員数</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="marketTrendChart"></canvas>
+            </div>
+        </section>
+
+        <!-- 競合分析 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-users text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">競合分析</h2>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white border border-gray-300 rounded-lg">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="px-4 py-3 text-left font-bold">連盟</th>
+                            <th class="px-4 py-3 text-center font-bold">加盟店数</th>
+                            <th class="px-4 py-3 text-center font-bold">会員数</th>
+                            <th class="px-4 py-3 text-center font-bold">加盟金</th>
+                            <th class="px-4 py-3 text-center font-bold">年成長率</th>
+                            <th class="px-4 py-3 text-center font-bold">特徴</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="px-4 py-3 font-semibold text-red-600">IBJ</td>
+                            <td class="px-4 py-3 text-center">4,502店</td>
+                            <td class="px-4 py-3 text-center">約97,749名</td>
+                            <td class="px-4 py-3 text-center">176万円〜</td>
+                            <td class="px-4 py-3 text-center text-green-600">+9.1%</td>
+                            <td class="px-4 py-3 text-sm">業界No.1、上場企業</td>
+                        </tr>
+                        <tr class="border-b hover:bg-blue-50 bg-blue-25">
+                            <td class="px-4 py-3 font-semibold text-blue-600">BIU</td>
+                            <td class="px-4 py-3 text-center">1,610店</td>
+                            <td class="px-4 py-3 text-center">約61,000名</td>
+                            <td class="px-4 py-3 text-center text-green-600">80万円</td>
+                            <td class="px-4 py-3 text-center text-yellow-600">低成長</td>
+                            <td class="px-4 py-3 text-sm">業界最古、低価格</td>
+                        </tr>
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="px-4 py-3 font-semibold">TMS</td>
+                            <td class="px-4 py-3 text-center">約1,400店</td>
+                            <td class="px-4 py-3 text-center">約87,000名</td>
+                            <td class="px-4 py-3 text-center">55万円</td>
+                            <td class="px-4 py-3 text-center">-</td>
+                            <td class="px-4 py-3 text-sm">コスパ重視</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-8">
+                <div class="bg-green-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-green-700">BIUの競合優位性</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            <span>50年の歴史と信頼性</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            <span>IBJの半額以下の加盟金</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            <span>直営店なしの純粋加盟店モデル</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                            <span>自宅開業・副業対応</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-orange-50 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-orange-700">改善すべき課題</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-exclamation-triangle text-orange-600 mr-2"></i>
+                            <span>IBJとの圧倒的規模差</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-exclamation-triangle text-orange-600 mr-2"></i>
+                            <span>低い成長率</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-exclamation-triangle text-orange-600 mr-2"></i>
+                            <span>ブランド認知度不足</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-exclamation-triangle text-orange-600 mr-2"></i>
+                            <span>デジタルマーケティング力不足</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 戦略目標 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-bullseye text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">3年間戦略目標</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gradient-to-br from-blue-100 to-blue-200 p-6 rounded-lg">
+                    <div class="text-center">
+                        <i class="fas fa-calendar-alt text-blue-600 text-3xl mb-3"></i>
+                        <h3 class="text-xl font-bold mb-2">Year 1（2025年）</h3>
+                        <p class="text-gray-700 mb-2">基盤強化</p>
+                        <div class="text-2xl font-bold text-blue-600">+60店</div>
+                        <p class="text-sm text-gray-600">月5店ペース</p>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-green-100 to-green-200 p-6 rounded-lg">
+                    <div class="text-center">
+                        <i class="fas fa-rocket text-green-600 text-3xl mb-3"></i>
+                        <h3 class="text-xl font-bold mb-2">Year 2（2026年）</h3>
+                        <p class="text-gray-700 mb-2">成長加速</p>
+                        <div class="text-2xl font-bold text-green-600">+80店</div>
+                        <p class="text-sm text-gray-600">月7店ペース</p>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-purple-100 to-purple-200 p-6 rounded-lg">
+                    <div class="text-center">
+                        <i class="fas fa-trophy text-purple-600 text-3xl mb-3"></i>
+                        <h3 class="text-xl font-bold mb-2">Year 3（2027年）</h3>
+                        <p class="text-gray-700 mb-2">安定成長</p>
+                        <div class="text-2xl font-bold text-purple-600">+100店</div>
+                        <p class="text-sm text-gray-600">月8店ペース</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="growthProjectionChart"></canvas>
+            </div>
+
+            <div class="bg-gray-50 p-6 rounded-lg mt-6">
+                <h3 class="text-xl font-bold mb-4 text-center">ターゲット戦略</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <i class="fas fa-user-tie text-blue-600 text-2xl mb-2"></i>
+                        <h4 class="font-bold mb-2">退職前後世代</h4>
+                        <p class="text-sm text-gray-600">50-65歳、時間・資金に余裕</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-female text-pink-600 text-2xl mb-2"></i>
+                        <h4 class="font-bold mb-2">子育て一段落女性</h4>
+                        <p class="text-sm text-gray-600">40-50代、コミュニケーション能力高</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-briefcase text-green-600 text-2xl mb-2"></i>
+                        <h4 class="font-bold mb-2">副業検討者</h4>
+                        <p class="text-sm text-gray-600">リスクを抑えた事業希望</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- マーケティング戦略 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-bullhorn text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">マーケティング戦略</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">デジタルマーケティング</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-3 bg-blue-50 rounded">
+                            <span class="font-semibold">SEO対策</span>
+                            <span class="text-blue-600">月30万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-green-50 rounded">
+                            <span class="font-semibold">リスティング広告</span>
+                            <span class="text-green-600">月50万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-purple-50 rounded">
+                            <span class="font-semibold">SNS広告</span>
+                            <span class="text-purple-600">月20万円</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">コンテンツ戦略</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-video text-red-600 mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">成功事例動画</span>
+                                <p class="text-sm text-gray-600">既存加盟店インタビュー</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-blog text-blue-600 mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">ブログ記事</span>
+                                <p class="text-sm text-gray-600">SEO対策記事月10本</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-chart-line text-green-600 mt-1 mr-3"></i>
+                            <div>
+                                <span class="font-semibold">比較コンテンツ</span>
+                                <p class="text-sm text-gray-600">連盟比較での差別化</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="marketingBudgetChart"></canvas>
+            </div>
+        </section>
+
+        <!-- 投資計画・収益予測 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-calculator text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">投資計画・収益予測</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">投資内訳（総額3,500万円）</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-4 bg-blue-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-users text-blue-600 mr-3"></i>
+                                <span class="font-semibold">人件費</span>
+                            </div>
+                            <span class="text-xl font-bold text-blue-600">1,500万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-green-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-megaphone text-green-600 mr-3"></i>
+                                <span class="font-semibold">マーケティング</span>
+                            </div>
+                            <span class="text-xl font-bold text-green-600">1,200万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-purple-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-cog text-purple-600 mr-3"></i>
+                                <span class="font-semibold">システム改善</span>
+                            </div>
+                            <span class="text-xl font-bold text-purple-600">500万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-orange-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-graduation-cap text-orange-600 mr-3"></i>
+                                <span class="font-semibold">研修・教材</span>
+                            </div>
+                            <span class="text-xl font-bold text-orange-600">200万円</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <i class="fas fa-calendar text-gray-600 mr-3"></i>
+                                <span class="font-semibold">イベント</span>
+                            </div>
+                            <span class="text-xl font-bold text-gray-600">100万円</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">収益予測（3年間）</h3>
+                    <div class="bg-gradient-to-br from-green-50 to-blue-50 p-6 rounded-lg">
+                        <div class="mb-6">
+                            <h4 class="font-bold text-lg mb-2">新規加盟金収入</h4>
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span>Year 1: 60店 × 80万円</span>
+                                    <span class="font-bold">4,800万円</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Year 2: 80店 × 80万円</span>
+                                    <span class="font-bold">6,400万円</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Year 3: 100店 × 80万円</span>
+                                    <span class="font-bold">8,000万円</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="border-t pt-4">
+                            <div class="flex justify-between text-lg">
+                                <span class="font-bold">3年間合計</span>
+                                <span class="font-bold text-green-600">約3億円</span>
+                            </div>
+                            <p class="text-sm text-gray-600 mt-2">※月会費収入増分含む</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </section>
+
+        <!-- リスク管理 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-shield-alt text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">リスク管理</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-red-700">主要リスク</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 border-l-4 border-red-500 bg-red-50">
+                            <h4 class="font-bold mb-2">市場縮小リスク</h4>
+                            <p class="text-sm text-gray-700">婚姻件数の継続的減少、少子化の進行</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-orange-500 bg-orange-50">
+                            <h4 class="font-bold mb-2">競合の価格攻勢</h4>
+                            <p class="text-sm text-gray-700">IBJや他連盟による加盟金引き下げ</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-yellow-500 bg-yellow-50">
+                            <h4 class="font-bold mb-2">人材確保困難</h4>
+                            <p class="text-sm text-gray-700">優秀な営業・サポート人材の不足</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-700">対策・緩和策</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 border-l-4 border-green-500 bg-green-50">
+                            <h4 class="font-bold mb-2">ニッチ市場特化</h4>
+                            <p class="text-sm text-gray-700">地方市場・中高年層への集中的アプローチ</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                            <h4 class="font-bold mb-2">サービス差別化</h4>
+                            <p class="text-sm text-gray-700">価格以外の価値提案強化、既存顧客満足度向上</p>
+                        </div>
+                        <div class="p-4 border-l-4 border-purple-500 bg-purple-50">
+                            <h4 class="font-bold mb-2">柔軟な人材活用</h4>
+                            <p class="text-sm text-gray-700">地方在住者活用、オンライン業務推進</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 実行スケジュール -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-calendar-check text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">実行スケジュール</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                    <div class="p-4 bg-blue-50 rounded-lg">
+                        <h3 class="font-bold text-blue-700 mb-2">Q1: 体制整備</h3>
+                        <ul class="text-sm space-y-1">
+                            <li>• 人材採用・研修</li>
+                            <li>• システム改善</li>
+                            <li>• マーケティング準備</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-green-50 rounded-lg">
+                        <h3 class="font-bold text-green-700 mb-2">Q2: マーケティング開始</h3>
+                        <ul class="text-sm space-y-1">
+                            <li>• デジタル広告開始</li>
+                            <li>• 地方説明会開催</li>
+                            <li>• 成功事例発信</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-4 bg-orange-50 rounded-lg">
+                        <h3 class="font-bold text-orange-700 mb-2">Q3: 成果測定・改善</h3>
+                        <ul class="text-sm space-y-1">
+                            <li>• KPI分析・改善</li>
+                            <li>• 施策最適化</li>
+                            <li>• Year 2計画準備</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-purple-50 rounded-lg">
+                        <h3 class="font-bold text-purple-700 mb-2">Q4: 次年度準備</h3>
+                        <ul class="text-sm space-y-1">
+                            <li>• Year 1総括</li>
+                            <li>• 成功要因分析</li>
+                            <li>• 戦略調整</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KPI・成功指標 -->
+        <section class="section-break">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-chart-line text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">KPI・成功指標</h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gradient-to-b from-blue-100 to-blue-50 rounded-lg">
+                    <i class="fas fa-store text-blue-600 text-3xl mb-3"></i>
+                    <h3 class="font-bold mb-2">新規加盟店数</h3>
+                    <div class="text-2xl font-bold text-blue-600">月7店</div>
+                    <p class="text-sm text-gray-600">年80店目標</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-b from-green-100 to-green-50 rounded-lg">
+                    <i class="fas fa-percentage text-green-600 text-3xl mb-3"></i>
+                    <h3 class="font-bold mb-2">成約率</h3>
+                    <div class="text-2xl font-bold text-green-600">20%</div>
+                    <p class="text-sm text-gray-600">15%から改善</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-b from-purple-100 to-purple-50 rounded-lg">
+                    <i class="fas fa-heart text-purple-600 text-3xl mb-3"></i>
+                    <h3 class="font-bold mb-2">継続率</h3>
+                    <div class="text-2xl font-bold text-purple-600">95%</div>
+                    <p class="text-sm text-gray-600">以上維持</p>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-b from-orange-100 to-orange-50 rounded-lg">
+                    <i class="fas fa-phone text-orange-600 text-3xl mb-3"></i>
+                    <h3 class="font-bold mb-2">問い合わせ数</h3>
+                    <div class="text-2xl font-bold text-orange-600">月80件</div>
+                    <p class="text-sm text-gray-600">50件から増加</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 結論 -->
+        <section class="mb-8">
+            <div class="flex items-center mb-6">
+                <i class="fas fa-flag-checkered text-blue-600 text-2xl mr-3"></i>
+                <h2 class="text-3xl font-bold text-gray-800">結論</h2>
+            </div>
+
+            <div class="bg-gradient-to-r from-blue-50 to-green-50 p-8 rounded-lg">
+                <p class="text-lg leading-relaxed mb-6">
+                    本事業計画は、株式会社BIUの市場環境と実際の規模を踏まえた現実的で実行可能な戦略です。
+                    厳しい市場環境の中でも、当社の持つ独自の強みを活かし、適切な投資により着実な成長を実現します。
+                </p>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <i class="fas fa-chart-growth text-green-600 text-2xl mb-3"></i>
+                        <h3 class="font-bold mb-2">着実な成長</h3>
+                        <p class="text-sm text-gray-700">3年で15%成長という現実的目標</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-yen-sign text-blue-600 text-2xl mb-3"></i>
+                        <h3 class="font-bold mb-2">効率的投資</h3>
+                        <p class="text-sm text-gray-700">3,500万円で最大効果を実現</p>
+                    </div>
+                    <div class="text-center">
+                        <i class="fas fa-shield text-purple-600 text-2xl mb-3"></i>
+                        <h3 class="font-bold mb-2">リスク管理</h3>
+                        <p class="text-sm text-gray-700">市場変化に対応する柔軟性</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 p-6 bg-white bg-opacity-80 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">期待される成果</h3>
+                    <div class="text-center">
+                        <p class="text-lg mb-2">
+                            <span class="font-bold text-blue-600">240店の新規加盟獲得</span>で
+                            <span class="font-bold text-green-600">結婚相談所連盟市場での確固たるポジション確立</span>
+                        </p>
+                        <p class="text-gray-700">
+                            投資回収7ヶ月、持続可能な成長基盤の構築により、
+                            BIUは次の50年に向けた成長軌道に乗ることができます。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <div class="bg-gray-800 text-white p-6 mt-8">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="mb-2">株式会社BIU（日本ブライダル連盟）</p>
+            <p class="text-sm text-gray-400">50年の信頼と実績 - 新たな成長への挑戦</p>
+        </div>
+    </div>
+
+    <script>
+        // 市場トレンドチャート
+        const ctx1 = document.getElementById('marketTrendChart').getContext('2d');
+        new Chart(ctx1, {
+            type: 'line',
+            data: {
+                labels: ['2020', '2021', '2022', '2023', '2024'],
+                datasets: [
+                    {
+                        label: '婚姻件数（万組）',
+                        data: [52.6, 50.1, 50.4, 48.9, 50.0],
+                        borderColor: 'rgb(239, 68, 68)',
+                        backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                        tension: 0.4
+                    },
+                    {
+                        label: '結婚相談所利用者（指数）',
+                        data: [100, 120, 180, 220, 250],
+                        borderColor: 'rgb(34, 197, 94)',
+                        backgroundColor: 'rgba(34, 197, 94, 0.1)',
+                        tension: 0.4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: '市場トレンド分析'
+                    },
+                    legend: {
+                        position: 'top',
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // 成長予測チャート
+        const ctx2 = document.getElementById('growthProjectionChart').getContext('2d');
+        new Chart(ctx2, {
+            type: 'bar',
+            data: {
+                labels: ['2024年（現在）', '2025年', '2026年', '2027年'],
+                datasets: [{
+                    label: '加盟店数',
+                    data: [1610, 1670, 1750, 1850],
+                    backgroundColor: [
+                        'rgba(59, 130, 246, 0.8)',
+                        'rgba(16, 185, 129, 0.8)',
+                        'rgba(139, 92, 246, 0.8)',
+                        'rgba(245, 158, 11, 0.8)'
+                    ],
+                    borderColor: [
+                        'rgb(59, 130, 246)',
+                        'rgb(16, 185, 129)',
+                        'rgb(139, 92, 246)',
+                        'rgb(245, 158, 11)'
+                    ],
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: '3年間成長予測'
+                    },
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: false,
+                        min: 1500
+                    }
+                }
+            }
+        });
+
+        // マーケティング予算チャート
+        const ctx3 = document.getElementById('marketingBudgetChart').getContext('2d');
+        new Chart(ctx3, {
+            type: 'doughnut',
+            data: {
+                labels: ['SEO対策', 'リスティング広告', 'SNS広告', 'コンテンツ制作', 'その他'],
+                datasets: [{
+                    data: [360, 600, 240, 180, 120],
+                    backgroundColor: [
+                        'rgba(59, 130, 246, 0.8)',
+                        'rgba(16, 185, 129, 0.8)',
+                        'rgba(139, 92, 246, 0.8)',
+                        'rgba(245, 158, 11, 0.8)',
+                        'rgba(107, 114, 128, 0.8)'
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'マーケティング予算配分（年1,500万円）'
+                    },
+                    legend: {
+                        position: 'right'
+                    }
+                }
+            }
+        });
+
+        // 収益チャート
+        const ctx4 = document.getElementById('revenueChart').getContext('2d');
+        new Chart(ctx4, {
+            type: 'bar',
+            data: {
+                labels: ['Year 1', 'Year 2', 'Year 3'],
+                datasets: [
+                    {
+                        label: '新規加盟金収入',
+                        data: [4800, 6400, 8000],
+                        backgroundColor: 'rgba(59, 130, 246, 0.8)'
+                    },
+                    {
+                        label: '月会費収入増分',
+                        data: [1080, 3600, 6840],
+                        backgroundColor: 'rgba(16, 185, 129, 0.8)'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: '3年間収益予測（万円）'
+                    }
+                },
+                scales: {
+                    x: {
+                        stacked: true
+                    },
+                    y: {
+                        stacked: true,
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDjtRt7AkSBR1%2BlxpseDGxb0VRo6SOGdIR%2BsTvUXkQ5g7Lw1%2BdhzMaHwVmgbOm4xOvFVftwh8LX6H%2Fs9b%2BCc3w%2FHFBrAC1ixA70%2FVKhw71J5kfY8a1x3S3BJwUPz7zP9LkgUjwTgfoAGL80IweoNdEyT3avxnF0gjYQg5HDDHvyb9nsmrnHcHBj95%2FnmRqH6DOQgUunCfQIXyteHhbslxXiygtoRqXztl4iTRjCUpBMCYITPdoRRCKw7E0xN3UCI%2BQlEyJLwwg7b1K4syHtI0pGYaPYHKgYdxsd%2BHPCYuBrD1R1NZOm5Epg2K%2FNdv1C%2F59ua56RPFDuO5lOF%2FGCrOnrLAQMs3gmzrCHQ8eT0xjV4STcuom1IL6c7d%2B5t512757fMxz%2BDylBBg9po79XK4zN1eIUWmUJ0dgmhNGqD0qz7735Qn2wBkLvh4N0o%2BvgGOIqy6u22YYp7Xqs%2BOWy2N3HAUuzsEa%2FrU9tLfHLbQ7e2EGE7ls%2BnEFqUDK%2Fo4w7bzdQ%3D%3D";
+        window.__genspark_locale = "ja-JP";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDjtRt7AkSBR1+lxpseDGxb0VRo6SOGdIR+sTvUXkQ5g7Lw1+dhzMaHwVmgbOm4xOvFVftwh8LX6H/s9b+Cc3w/HFBrAC1ixA70/VKhw71J5kfY8a1x3S3BJwUPz7zP9LkgUjwTgfoAGL80IweoNdEyT3avxnF0gjYQg5HDDHvyb9nsmrnHcHBj95/nmRqH6DOQgUunCfQIXyteHhbslxXiygtoRqXztl4iTRjCUpBMCYITPdoRRCKw7E0xN3UCI+QlEyJLwwg7b1K4syHtI0pGYaPYHKgYdxsd+HPCYuBrD1R1NZOm5Epg2K/Ndv1C/59ua56RPFDuO5lOF/GCrOnrLAQMs3gmzrCHQ8eT0xjV4STcuom1IL6c7d+5t512757fMxz+DylBBg9po79XK4zN1eIUWmUJ0dgmhNGqD0qz7735Qn2wBkLvh4N0o+vgGOIqy6u22YYp7Xqs+OWy2N3HAUuzsEa/rU9tLfHLbQ7e2EGE7ls+nEFqUDK/o4w7bzdQ==";
+    </script>
+    
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
